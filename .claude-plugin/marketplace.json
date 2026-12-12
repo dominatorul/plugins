@@ -11,7 +11,7 @@
       "name": "cache-maxxer",
       "source": {
         "source": "github",
-        "repo": "vayaan-labs/cache-maxxer"
+        "repo": "dominatorul/cache-maxxer"
       },
       "description": "Shows the prompt cache's countdown and hit rate above the input box, explains every cache break and cache expiry, and can keep the cache warm to cut Claude Code cost",
       "license": "MIT",
